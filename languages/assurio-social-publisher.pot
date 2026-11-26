@@ -1,0 +1,1084 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Assurio Social Publisher 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: assurio-social-publisher\n"
+
+#: includes/class-admin-columns.php:59 includes/class-admin-columns.php:64
+msgid "Social"
+msgstr ""
+
+#: includes/class-admin-columns.php:89
+msgid "planned"
+msgstr ""
+
+#: includes/class-health.php:56
+msgid "Token cannot be decrypted (salts in wp-config.php changed?). Reconnect."
+msgstr ""
+
+#: includes/class-health.php:91 includes/class-settings.php:327
+msgid "invalid"
+msgstr ""
+
+#. translators: %s: permission names
+#: includes/class-health.php:94
+#, php-format
+msgid "missing permission: %s"
+msgstr ""
+
+#. translators: 1: page id, 2: error
+#: includes/class-health.php:115
+#, php-format
+msgid "Connection problem with Page %1$s: %2$s"
+msgstr ""
+
+#: includes/class-health.php:148 includes/class-health.php:170
+msgid "Social Publisher:"
+msgstr ""
+
+#: includes/class-health.php:151 includes/class-health.php:173
+msgid "Reconnect"
+msgstr ""
+
+#: includes/class-health.php:171
+msgid ""
+"the connection with Facebook/Instagram no longer works, posts cannot be "
+"shared."
+msgstr ""
+
+#: includes/class-image.php:83
+msgid "The image file cannot be found."
+msgstr ""
+
+#: includes/class-image.php:105
+msgid "The image has no valid size."
+msgstr ""
+
+#. translators: %d: minimum width in pixels
+#: includes/class-image.php:127
+#, php-format
+msgid "The image is too small for Instagram (minimum %d pixels wide)."
+msgstr ""
+
+#: includes/class-lang.php:49
+msgid "All posts"
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: includes/class-meta-client.php:147
+#, php-format
+msgid "Unexpected answer from Meta (HTTP %d)."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: includes/class-meta-client.php:160
+#, php-format
+msgid "Meta answered with HTTP %d."
+msgstr ""
+
+#: includes/class-meta-client.php:178
+msgid "Unknown Meta error."
+msgstr ""
+
+#: includes/class-meta-client.php:182
+msgid ""
+"The access token is no longer valid. Reconnect the account in the plugin "
+"settings."
+msgstr ""
+
+#: includes/class-meta-client.php:184
+msgid ""
+"A permission is missing. Reconnect and accept all requested permissions, and "
+"check that you have a role on the Page."
+msgstr ""
+
+#: includes/class-meta-client.php:186
+msgid ""
+"Meta temporarily blocked this action (spam protection). Try again later."
+msgstr ""
+
+#: includes/class-meta-client.php:188
+msgid "Instagram does not accept the aspect ratio of this image."
+msgstr ""
+
+#: includes/class-meta-client.php:190
+msgid ""
+"Instagram could not download the image. The site must be publicly reachable."
+msgstr ""
+
+#: includes/class-meta-client.php:346 includes/class-meta-client.php:359
+msgid "App ID and App Secret are required for this check."
+msgstr ""
+
+#: includes/class-metabox.php:77
+msgid "Share on social media"
+msgstr ""
+
+#: includes/class-metabox.php:114
+msgid "Sharing..."
+msgstr ""
+
+#: includes/class-metabox.php:115 includes/class-metabox.php:256
+msgid "Share now"
+msgstr ""
+
+#: includes/class-metabox.php:116
+msgid "Choose image for social media"
+msgstr ""
+
+#: includes/class-metabox.php:117
+msgid "Use this image"
+msgstr ""
+
+#: includes/class-metabox.php:118
+msgid "Tick at least one account first."
+msgstr ""
+
+#: includes/class-metabox.php:119
+msgid "Share this post now on the ticked accounts?"
+msgstr ""
+
+#: includes/class-metabox.php:120
+msgid "Forget this share so the post can be shared again on this account?"
+msgstr ""
+
+#: includes/class-metabox.php:121
+msgid "Something went wrong. Check the log in the plugin settings."
+msgstr ""
+
+#: includes/class-metabox.php:122
+msgid "Save the post first."
+msgstr ""
+
+#: includes/class-metabox.php:123
+msgid "characters"
+msgstr ""
+
+#: includes/class-metabox.php:124
+msgid "Copied"
+msgstr ""
+
+#: includes/class-metabox.php:125 includes/class-settings.php:222
+#: includes/class-settings.php:402
+msgid "Show"
+msgstr ""
+
+#: includes/class-metabox.php:126
+msgid "Hide"
+msgstr ""
+
+#: includes/class-metabox.php:144
+msgid "No social media account connected yet."
+msgstr ""
+
+#: includes/class-metabox.php:146
+msgid "Connect accounts"
+msgstr ""
+
+#: includes/class-metabox.php:172
+msgid ""
+"Test mode is on: nothing is sent to the social networks, the text is only "
+"written to the log."
+msgstr ""
+
+#: includes/class-metabox.php:175
+msgid "Share on"
+msgstr ""
+
+#: includes/class-metabox.php:192 includes/class-settings.php:655
+msgid "When"
+msgstr ""
+
+#: includes/class-metabox.php:194
+msgid "Not automatically (use \"Share now\")"
+msgstr ""
+
+#: includes/class-metabox.php:194
+msgid "As soon as the post is published"
+msgstr ""
+
+#: includes/class-metabox.php:195
+msgid "At a set time"
+msgstr ""
+
+#: includes/class-metabox.php:196
+msgid "Do not share"
+msgstr ""
+
+#: includes/class-metabox.php:212
+msgid "Date and time to share"
+msgstr ""
+
+#. translators: %s: time zone of the site, e.g. Europe/Brussels or +00:00
+#: includes/class-metabox.php:215
+#, php-format
+msgid "Time zone of the site: %s"
+msgstr ""
+
+#: includes/class-metabox.php:222
+msgid "Text and image"
+msgstr ""
+
+#: includes/class-metabox.php:233
+msgid "Leave empty to use the template from the settings. Placeholders:"
+msgstr ""
+
+#: includes/class-metabox.php:238
+msgid "Image"
+msgstr ""
+
+#: includes/class-metabox.php:241
+msgid "The featured image is used."
+msgstr ""
+
+#: includes/class-metabox.php:242
+msgid "Other image"
+msgstr ""
+
+#: includes/class-metabox.php:243
+msgid "Back to featured image"
+msgstr ""
+
+#. translators: %s: list of network names, e.g. "Instagram"
+#: includes/class-metabox.php:246
+#, php-format
+msgid ""
+"Facebook shows the link preview of the post. %s uses this image, cropped to "
+"between 4:5 and 1.91:1 if needed."
+msgstr ""
+
+#: includes/class-metabox.php:250
+msgid "Show preview"
+msgstr ""
+
+#: includes/class-metabox.php:258
+msgid "Nothing is shared before the post is published."
+msgstr ""
+
+#: includes/class-metabox.php:306 includes/class-settings.php:668
+msgid "view"
+msgstr ""
+
+#: includes/class-metabox.php:309
+msgid "share again"
+msgstr ""
+
+#: includes/class-metabox.php:325
+msgid "queued"
+msgstr ""
+
+#: includes/class-metabox.php:326
+msgid "busy"
+msgstr ""
+
+#: includes/class-metabox.php:327
+msgid "shared"
+msgstr ""
+
+#: includes/class-metabox.php:328
+msgid "failed"
+msgstr ""
+
+#: includes/class-metabox.php:329
+msgid "test only"
+msgstr ""
+
+#: includes/class-metabox.php:330
+msgid "cancelled"
+msgstr ""
+
+#: includes/class-metabox.php:438 includes/class-oauth.php:56
+#: includes/class-oauth.php:72 includes/class-oauth.php:115
+#: includes/class-oauth.php:137 includes/class-oauth.php:170
+#: includes/class-settings.php:734
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-metabox.php:449
+msgid "Publish the post first."
+msgstr ""
+
+#: includes/class-metabox.php:463
+msgid "Tick at least one account that has not been shared yet."
+msgstr ""
+
+#. translators: %s: destination
+#: includes/class-metabox.php:506
+#, php-format
+msgid "Share status reset for %s, can be shared again."
+msgstr ""
+
+#: includes/class-networks.php:115
+msgid "Facebook text"
+msgstr ""
+
+#: includes/class-networks.php:125
+msgid "Instagram caption"
+msgstr ""
+
+#. translators: %s: network name
+#: includes/class-networks.php:216
+#, php-format
+msgid "%s text"
+msgstr ""
+
+#: includes/class-oauth.php:86
+msgid "No code was returned."
+msgstr ""
+
+#: includes/class-oauth.php:153
+msgid "Facebook returned no code."
+msgstr ""
+
+#: includes/class-oauth.php:176
+msgid "No token pasted."
+msgstr ""
+
+#: includes/class-oauth.php:186
+msgid "Connected with a pasted Page token."
+msgstr ""
+
+#. translators: %d: number of pages
+#: includes/class-oauth.php:231
+#, php-format
+msgid "Connected: %d Facebook Page(s) found."
+msgstr ""
+
+#: includes/class-plugin.php:79 includes/class-settings.php:66
+msgid "Settings"
+msgstr ""
+
+#. translators: %d: minutes
+#: includes/class-publisher.php:211
+#, php-format
+msgid "Temporary problem, new attempt in %d minutes."
+msgstr ""
+
+#: includes/class-publisher.php:231
+msgid "Post not found."
+msgstr ""
+
+#: includes/class-publisher.php:247
+msgid "The post is not published, so it was not shared."
+msgstr ""
+
+#: includes/class-publisher.php:252
+msgid "This account is no longer connected."
+msgstr ""
+
+#. translators: 1: destination, 2: text, 3: link or image info
+#: includes/class-publisher.php:273
+#, php-format
+msgid "TEST MODE, nothing sent to %1$s. Text: \"%2$s\" | %3$s"
+msgstr ""
+
+#: includes/class-publisher.php:282
+msgid "No valid access token. Reconnect the account in the settings."
+msgstr ""
+
+#. translators: %s: network name
+#: includes/class-publisher.php:303
+#, php-format
+msgid "%s is not available. Is the add-on still active?"
+msgstr ""
+
+#: includes/class-publisher.php:325
+msgid ""
+"Instagram has to download the image from this site, but the site is not "
+"publicly reachable (local or test address)."
+msgstr ""
+
+#: includes/class-publisher.php:332
+msgid ""
+"Instagram needs an image. Set a featured image or choose an image in the box."
+msgstr ""
+
+#. translators: %s: status text from Instagram
+#: includes/class-publisher.php:361
+#, php-format
+msgid "Instagram could not process the image: %s"
+msgstr ""
+
+#: includes/class-publisher.php:371
+msgid "Instagram is still processing the image."
+msgstr ""
+
+#: includes/class-publisher.php:392
+msgid "no image (Instagram would refuse this)"
+msgstr ""
+
+#. translators: %s: destination
+#: includes/class-publisher.php:420
+#, php-format
+msgid "Shared on %s."
+msgstr ""
+
+#. translators: 1: destination, 2: error
+#: includes/class-publisher.php:453
+#, php-format
+msgid "Not shared on %1$s: %2$s"
+msgstr ""
+
+#: includes/class-settings.php:50 includes/class-settings.php:51
+#: includes/class-settings.php:85
+msgid "Social Publisher"
+msgstr ""
+
+#: includes/class-settings.php:65
+msgid "Connection"
+msgstr ""
+
+#: includes/class-settings.php:67
+msgid "Texts"
+msgstr ""
+
+#: includes/class-settings.php:68
+msgid "Log"
+msgstr ""
+
+#: includes/class-settings.php:69
+msgid "Help"
+msgstr ""
+
+#: includes/class-settings.php:90
+msgid ""
+"Test mode is on: nothing is sent to the social networks. Shares are only "
+"written to the log."
+msgstr ""
+
+#: includes/class-settings.php:90
+msgid "(forced by the ASSURIO_SP_TEST_MODE constant in wp-config.php)"
+msgstr ""
+
+#: includes/class-settings.php:131
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-settings.php:132
+msgid "Connected. The pages below can now be used."
+msgstr ""
+
+#: includes/class-settings.php:133
+msgid ""
+"Facebook and Instagram disconnected. Their tokens have been removed from this"
+" site."
+msgstr ""
+
+#: includes/class-settings.php:134
+msgid "Log cleared."
+msgstr ""
+
+#: includes/class-settings.php:135
+msgid "Connection checked."
+msgstr ""
+
+#: includes/class-settings.php:136
+msgid ""
+"Connected, but no Facebook Page was found where this user can publish. Check "
+"the Page roles and the permissions you accepted."
+msgstr ""
+
+#: includes/class-settings.php:137
+msgid "That did not work:"
+msgstr ""
+
+#: includes/class-settings.php:138
+msgid "The login took too long or was not started from this site. Try again."
+msgstr ""
+
+#: includes/class-settings.php:139
+msgid "Fill in the App ID and App Secret first."
+msgstr ""
+
+#: includes/class-settings.php:140
+msgid "Saved, but the keys are not correct yet. See the message below."
+msgstr ""
+
+#: includes/class-settings.php:177
+msgid "1. Meta app"
+msgstr ""
+
+#: includes/class-settings.php:178
+msgid ""
+"The plugin talks to Facebook and Instagram through your own Meta app "
+"(developers.facebook.com). The Help tab explains how to create one in about "
+"fifteen minutes."
+msgstr ""
+
+#: includes/class-settings.php:185
+msgid "The App ID or App Secret is not correct."
+msgstr ""
+
+#. translators: 1: app name, 2: app id
+#: includes/class-settings.php:194
+#, php-format
+msgid "Keys checked: Meta app \"%1$s\" (ID %2$s) found."
+msgstr ""
+
+#: includes/class-settings.php:212
+msgid "App ID"
+msgstr ""
+
+#: includes/class-settings.php:214
+msgid ""
+"A number of about 15 digits. Find it at the top of the app dashboard, or "
+"under App settings > Basic."
+msgstr ""
+
+#: includes/class-settings.php:216
+msgid "Open my Meta apps"
+msgstr ""
+
+#: includes/class-settings.php:220
+msgid "App Secret"
+msgstr ""
+
+#: includes/class-settings.php:223
+msgid ""
+"32 characters (digits and letters a to f). App settings > Basic > App secret "
+"> Show, Meta asks for your Facebook password."
+msgstr ""
+
+#: includes/class-settings.php:225
+msgid "Open App settings > Basic"
+msgstr ""
+
+#: includes/class-settings.php:226
+msgid "Stored encrypted. Leave empty to keep the current secret."
+msgstr ""
+
+#: includes/class-settings.php:230
+msgid "Configuration ID (optional)"
+msgstr ""
+
+#: includes/class-settings.php:232
+msgid ""
+"Only for apps that use \"Facebook Login for Business\". Leave empty for a "
+"classic Facebook Login."
+msgstr ""
+
+#: includes/class-settings.php:236
+msgid "Graph API version"
+msgstr ""
+
+#: includes/class-settings.php:238
+msgid ""
+"Meta supports every version for about two years. Raise it when Meta announces"
+" the end of the current one."
+msgstr ""
+
+#: includes/class-settings.php:241
+msgid "Save and check the keys"
+msgstr ""
+
+#: includes/class-settings.php:248
+msgid "Valid OAuth Redirect URI"
+msgstr ""
+
+#: includes/class-settings.php:250
+msgid ""
+"Facebook Login > Settings > Valid OAuth Redirect URIs (exactly this address)."
+msgstr ""
+
+#: includes/class-settings.php:253
+msgid "App domain"
+msgstr ""
+
+#: includes/class-settings.php:255
+msgid "App settings > Basic > App domains."
+msgstr ""
+
+#: includes/class-settings.php:258
+msgid "Site URL"
+msgstr ""
+
+#: includes/class-settings.php:260
+msgid "App settings > Basic > Add platform > Website > Site URL."
+msgstr ""
+
+#: includes/class-settings.php:263
+msgid "Privacy policy URL"
+msgstr ""
+
+#: includes/class-settings.php:265
+msgid "App settings > Basic > Privacy policy URL (required by Meta)."
+msgstr ""
+
+#: includes/class-settings.php:265
+msgid ""
+"No published privacy policy page is set in Settings > Privacy. Fill in the "
+"address of your privacy policy in the Meta app yourself."
+msgstr ""
+
+#: includes/class-settings.php:268
+msgid "Fill these in at Meta"
+msgstr ""
+
+#: includes/class-settings.php:274 includes/class-settings.php:382
+msgid "Copy"
+msgstr ""
+
+#: includes/class-settings.php:280
+msgid "2. Connect Facebook Pages and Instagram"
+msgstr ""
+
+#: includes/class-settings.php:283
+msgid "Save the App ID and App Secret first."
+msgstr ""
+
+#: includes/class-settings.php:285
+msgid "Correct the App ID and App Secret first (see the message above)."
+msgstr ""
+
+#: includes/class-settings.php:287
+msgid ""
+"Log in with a Facebook user that is an admin or editor of the Page. Instagram"
+" accounts are found through the Facebook Page they are linked to (Instagram "
+"professional account required)."
+msgstr ""
+
+#: includes/class-settings.php:291
+msgid "Reconnect / refresh pages"
+msgstr ""
+
+#: includes/class-settings.php:291
+msgid "Connect with Facebook"
+msgstr ""
+
+#: includes/class-settings.php:295
+msgid "Alternative: paste an access token"
+msgstr ""
+
+#: includes/class-settings.php:296
+msgid ""
+"Useful when the redirect cannot be set up (for example on a local site). "
+"Generate a User or Page access token with the Graph API Explorer, with the "
+"permissions listed in the Help tab. A user token is exchanged for a long "
+"lived one when the App Secret is known."
+msgstr ""
+
+#: includes/class-settings.php:301
+msgid "Use this token"
+msgstr ""
+
+#: includes/class-settings.php:305
+msgid "3. Connected accounts"
+msgstr ""
+
+#. translators: 1: Facebook user name, 2: date
+#: includes/class-settings.php:311
+#, php-format
+msgid "Connected by %1$s on %2$s, through the one-click connection."
+msgstr ""
+
+#. translators: 1: Facebook user name, 2: date
+#: includes/class-settings.php:311
+#, php-format
+msgid "Connected by %1$s on %2$s."
+msgstr ""
+
+#: includes/class-settings.php:319
+msgid "Facebook Page"
+msgstr ""
+
+#: includes/class-settings.php:319
+msgid "Instagram"
+msgstr ""
+
+#: includes/class-settings.php:319
+msgid "Status"
+msgstr ""
+
+#: includes/class-settings.php:323
+msgid "not checked yet"
+msgstr ""
+
+#: includes/class-settings.php:325
+msgid "OK"
+msgstr ""
+
+#: includes/class-settings.php:333
+msgid "no Instagram professional account linked to this Page"
+msgstr ""
+
+#. translators: %s: date
+#: includes/class-settings.php:341
+#, php-format
+msgid "Last check: %s. The check runs daily."
+msgstr ""
+
+#: includes/class-settings.php:348
+msgid "Check connection now"
+msgstr ""
+
+#: includes/class-settings.php:350
+msgid "Disconnect all accounts and delete the tokens from this site?"
+msgstr ""
+
+#: includes/class-settings.php:353
+msgid "Disconnect"
+msgstr ""
+
+#: includes/class-settings.php:365
+msgid ""
+"This site has a local or test address. Facebook posts work, but Instagram "
+"cannot download images from here. Use test mode on this environment."
+msgstr ""
+
+#: includes/class-settings.php:421
+msgid "Meta app created and keys checked"
+msgstr ""
+
+#: includes/class-settings.php:422
+msgid "Facebook Page connected"
+msgstr ""
+
+#: includes/class-settings.php:423
+msgid "Instagram account found (optional)"
+msgstr ""
+
+#: includes/class-settings.php:424
+msgid "First post shared"
+msgstr ""
+
+#: includes/class-settings.php:430
+msgid "Setup progress"
+msgstr ""
+
+#. translators: 1: steps done, 2: total steps
+#: includes/class-settings.php:432
+#, php-format
+msgid "Setup: %1$d of %2$d steps done"
+msgstr ""
+
+#: includes/class-settings.php:449 includes/class-settings.php:695
+msgid ""
+"Open a published post, tick an account in the \"Share on social media\" box "
+"and click \"Share now\". Turn on test mode first if you want to try without "
+"posting."
+msgstr ""
+
+#: includes/class-settings.php:467
+msgid "Social Publisher Pro"
+msgstr ""
+
+#: includes/class-settings.php:468
+msgid ""
+"Connect Facebook and Instagram in one click without creating a Meta app, and "
+"share to Threads and LinkedIn company pages too."
+msgstr ""
+
+#: includes/class-settings.php:469
+msgid "More about Pro"
+msgstr ""
+
+#: includes/class-settings.php:487
+msgid "Post types"
+msgstr ""
+
+#: includes/class-settings.php:506
+msgid "The share box appears on these post types."
+msgstr ""
+
+#: includes/class-settings.php:509
+msgid "Ticked by default"
+msgstr ""
+
+#: includes/class-settings.php:511
+msgid "Connect accounts first."
+msgstr ""
+
+#: includes/class-settings.php:533
+msgid ""
+"Accounts ticked here are pre-selected in the box of new posts in that "
+"language. Nothing is shared unless the box stays ticked. Leave everything "
+"empty to always choose by hand."
+msgstr ""
+
+#: includes/class-settings.php:540
+msgid "Link tracking"
+msgstr ""
+
+#: includes/class-settings.php:542
+msgid "Add UTM tags to the link"
+msgstr ""
+
+#: includes/class-settings.php:543
+msgid "utm_campaign:"
+msgstr ""
+
+#: includes/class-settings.php:545
+msgid ""
+"Lets you see in Google Analytics how many visitors came from each social "
+"network."
+msgstr ""
+
+#: includes/class-settings.php:549
+msgid "Link preview"
+msgstr ""
+
+#: includes/class-settings.php:551
+msgid "Ask Facebook to re-read the title and image of the post before posting"
+msgstr ""
+
+#: includes/class-settings.php:557
+msgid "Excerpt length"
+msgstr ""
+
+#: includes/class-settings.php:559
+msgid "words, used when a post has no manual excerpt"
+msgstr ""
+
+#: includes/class-settings.php:563
+msgid "Maximum hashtags"
+msgstr ""
+
+#: includes/class-settings.php:565
+msgid "made from tags and categories (0 = none)"
+msgstr ""
+
+#: includes/class-settings.php:577
+msgid "Skip categories"
+msgstr ""
+
+#: includes/class-settings.php:586
+msgid ""
+"Technical categories that should never become a hashtag or {category}. The "
+"default category is always skipped."
+msgstr ""
+
+#: includes/class-settings.php:592
+msgid "Test mode"
+msgstr ""
+
+#: includes/class-settings.php:595
+msgid ""
+"Send nothing to the social networks, only write what would be posted to the "
+"log"
+msgstr ""
+
+#: includes/class-settings.php:599
+msgid "Uninstall"
+msgstr ""
+
+#: includes/class-settings.php:601
+msgid ""
+"Delete all settings, tokens and share history when the plugin is deleted"
+msgstr ""
+
+#: includes/class-settings.php:616
+msgid ""
+"Default texts per language. Editors can still write their own text per post. "
+"Available placeholders:"
+msgstr ""
+
+#: includes/class-settings.php:620
+msgid ""
+"Links in an Instagram caption are not clickable, which is why the Instagram "
+"text refers to the link in the bio."
+msgstr ""
+
+#: includes/class-settings.php:641
+msgid "Leave a field empty to use the text shown in grey."
+msgstr ""
+
+#: includes/class-settings.php:652
+msgid "Nothing in the log yet."
+msgstr ""
+
+#: includes/class-settings.php:655
+msgid "Post"
+msgstr ""
+
+#: includes/class-settings.php:655
+msgid "Message"
+msgstr ""
+
+#: includes/class-settings.php:675
+msgid "Clear log"
+msgstr ""
+
+#: includes/class-settings.php:685
+msgid ""
+"Make sure the Instagram account is a professional account (Business or "
+"Creator) and is linked to the Facebook Page (Instagram app: Settings > "
+"Account type and tools, or Meta Business Suite > Settings > Linked accounts)."
+msgstr ""
+
+#: includes/class-settings.php:686
+msgid ""
+"Go to developers.facebook.com, log in with a Facebook user that manages the "
+"Page, and choose My Apps > Create app."
+msgstr ""
+
+#: includes/class-settings.php:687
+msgid ""
+"Choose the use case \"Manage everything on your Page\" (or type "
+"\"Business\"), give the app a name and link it to the Business portfolio of "
+"the client if there is one."
+msgstr ""
+
+#: includes/class-settings.php:688
+msgid ""
+"In the app, add the products/permissions: Facebook Login (or Facebook Login "
+"for Business), pages_show_list, pages_read_engagement, pages_manage_posts, "
+"business_management, instagram_basic and instagram_content_publish."
+msgstr ""
+
+#. translators: %s: redirect URI
+#: includes/class-settings.php:690
+#, php-format
+msgid "Under Facebook Login > Settings, add this Valid OAuth Redirect URI: %s"
+msgstr ""
+
+#. translators: %s: redirect URI
+#: includes/class-settings.php:691
+msgid ""
+"Under App settings > Basic, fill in the app domain, site URL and privacy "
+"policy URL. The Connection tab lists the exact values with a Copy button."
+msgstr ""
+
+#: includes/class-settings.php:692
+msgid ""
+"Copy the App ID and App Secret from App settings > Basic into the Connection "
+"tab and click \"Save and check the keys\". A green message with the app name "
+"means the keys are right."
+msgstr ""
+
+#: includes/class-settings.php:693
+msgid ""
+"Only people with a role on the app (administrator, developer, tester) can "
+"connect. For a company posting on its own Page that is enough: no App Review "
+"needed. If the app dashboard shows a Publish or Go live step, go live once "
+"the connection works: posts from an app in development mode are only visible "
+"to people with a role on the app. Apps of type Business have no development "
+"mode."
+msgstr ""
+
+#: includes/class-settings.php:694
+msgid ""
+"Click \"Connect with Facebook\", choose the Page (and its Instagram account) "
+"and accept all permissions."
+msgstr ""
+
+#: includes/class-settings.php:697
+msgid "Setting up the Meta app"
+msgstr ""
+
+#: includes/class-settings.php:708
+msgid "Good to know"
+msgstr ""
+
+#: includes/class-settings.php:710
+msgid ""
+"Nothing is shared automatically. Only accounts ticked in the box of a post "
+"are used, and every account is shared at most once per post (use \"share "
+"again\" to repeat it)."
+msgstr ""
+
+#: includes/class-settings.php:711
+msgid ""
+"Facebook gets a link post: Facebook builds the preview from the title and "
+"image of the post (Open Graph tags from your SEO plugin)."
+msgstr ""
+
+#: includes/class-settings.php:712
+msgid ""
+"Instagram gets a photo post with the caption. The image is converted to JPEG "
+"and cropped to a ratio Instagram accepts. Links in captions are not "
+"clickable."
+msgstr ""
+
+#: includes/class-settings.php:713
+msgid ""
+"Instagram allows 50 posts per account per 24 hours through the API, and at "
+"most 30 hashtags and 2200 characters per caption."
+msgstr ""
+
+#: includes/class-settings.php:714
+msgid ""
+"Tokens are stored encrypted with the salts in wp-config.php. After moving the"
+" database to another environment, connect again on that environment."
+msgstr ""
+
+#: includes/class-settings.php:715
+msgid ""
+"Page tokens obtained through the login do not expire, but become invalid when"
+" the user loses the Page role, changes the password or removes the app. The "
+"daily check warns administrators when that happens."
+msgstr ""
+
+#: includes/class-settings.php:716
+msgid ""
+"Sharing uses WP-Cron. On sites with little traffic, set up a real cron job "
+"that calls wp-cron.php every few minutes."
+msgstr ""
+
+#: includes/class-settings.php:717
+msgid ""
+"Add define( 'ASSURIO_SP_TEST_MODE', true ); to wp-config.php on local and "
+"staging copies so they never post by accident."
+msgstr ""
+
+#: includes/class-settings.php:775
+msgid "The App ID should be a number of about 15 digits."
+msgstr ""
+
+#: includes/class-settings.php:777
+msgid ""
+"The App Secret should be 32 characters (0-9 and a-f). Did you copy the App ID"
+" or a token by mistake?"
+msgstr ""
+
+#: includes/class-settings.php:784
+msgid "Meta could not be reached to check the keys. Save again in a moment."
+msgstr ""
+
+#: includes/class-settings.php:785
+msgid ""
+"Meta does not recognise this combination. Check that the App ID and App "
+"Secret belong to the same app."
+msgstr ""
+
+#: includes/class-settings.php:842
+msgid "Facebook and Instagram disconnected."
+msgstr ""
+
+#: includes/class-template.php:29
+msgid "Post title"
+msgstr ""
+
+#: includes/class-template.php:30
+msgid "Excerpt, or the start of the text"
+msgstr ""
+
+#: includes/class-template.php:31
+msgid ""
+"Link to the post (with UTM tags if enabled). Facebook always adds the link "
+"preview, so {url} is only needed if you want the address in the text as well."
+msgstr ""
+
+#: includes/class-template.php:32
+msgid "First category"
+msgstr ""
+
+#: includes/class-template.php:33
+msgid "Hashtags made from the tags (and categories)"
+msgstr ""
+
+#: includes/class-template.php:34
+msgid "Site name"
+msgstr ""
+
+#: includes/class-template.php:35
+msgid "Author name"
+msgstr ""
+
+#. translators: %s: destination
+#: includes/class-publisher.php
+#, php-format
+msgid "Not shared on %s: the editor removed it or chose not to share."
+msgstr ""
